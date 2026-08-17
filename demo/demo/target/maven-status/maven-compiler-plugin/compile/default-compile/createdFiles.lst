@@ -1,0 +1,17 @@
+Arian\demo\Controller\BloqueController.class
+Arian\demo\Repository\BloqueRepository.class
+Arian\demo\Service\PagoService.class
+Arian\demo\Entity\Pago.class
+Arian\demo\DemoApplication.class
+Arian\demo\Controller\PagoController.class
+Arian\demo\Entity\Departamento.class
+Arian\demo\Repository\CondominoRepository.class
+Arian\demo\Entity\Bloque.class
+Arian\demo\Service\BloqueService.class
+Arian\demo\Service\DepartamentoService.class
+Arian\demo\Repository\DepartamentoRepository.class
+Arian\demo\Entity\Condomino.class
+Arian\demo\Service\CondominoService.class
+Arian\demo\Repository\PagoRepository.class
+Arian\demo\Controller\DepartamentoController.class
+Arian\demo\Controller\CondominoController.class
